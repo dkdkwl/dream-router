@@ -6,6 +6,6 @@ export default function VideoDetail() {
     const params = useParams();
     console.log(videoId);
   return (
-    <div>VideoDetail</div>
+    <div>VideoDetail {videoId}</div>
   )
 }
