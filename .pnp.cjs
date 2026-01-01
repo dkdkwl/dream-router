@@ -39,6 +39,7 @@ const RAW_RUNTIME_STATE =
           ["globals", "npm:16.5.0"],\
           ["react", "npm:19.2.3"],\
           ["react-dom", "virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:19.2.3"],\
+          ["react-router-dom", "virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:7.11.0"],\
           ["vite", "virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:7.3.0"]\
         ],\
         "linkType": "SOFT"\
@@ -1338,6 +1339,15 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["cookie", [\
+      ["npm:1.1.1", {\
+        "packageLocation": "../../../AppData/Local/Yarn/Berry/cache/cookie-npm-1.1.1-881103ddeb-10c0.zip/node_modules/cookie/",\
+        "packageDependencies": [\
+          ["cookie", "npm:1.1.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["cross-spawn", [\
       ["npm:7.0.6", {\
         "packageLocation": "../../../AppData/Local/Yarn/Berry/cache/cross-spawn-npm-7.0.6-264bddf921-10c0.zip/node_modules/cross-spawn/",\
@@ -1406,6 +1416,7 @@ const RAW_RUNTIME_STATE =
           ["globals", "npm:16.5.0"],\
           ["react", "npm:19.2.3"],\
           ["react-dom", "virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:19.2.3"],\
+          ["react-router-dom", "virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:7.11.0"],\
           ["vite", "virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:7.3.0"]\
         ],\
         "linkType": "SOFT"\
@@ -2505,6 +2516,61 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["react-router", [\
+      ["npm:7.11.0", {\
+        "packageLocation": "../../../AppData/Local/Yarn/Berry/cache/react-router-npm-7.11.0-aa25ff1a19-10c0.zip/node_modules/react-router/",\
+        "packageDependencies": [\
+          ["react-router", "npm:7.11.0"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:2fb57749b0c63386795d245433a82275877f1169acf220202750fd53eda1ade07a3d0c5028035d30dabd533202c1e5248649b9b6950334cfe964f0f6c7bd50e1#npm:7.11.0", {\
+        "packageLocation": "./.yarn/__virtual__/react-router-virtual-978d499cb7/4/AppData/Local/Yarn/Berry/cache/react-router-npm-7.11.0-aa25ff1a19-10c0.zip/node_modules/react-router/",\
+        "packageDependencies": [\
+          ["@types/react", "npm:19.2.7"],\
+          ["@types/react-dom", "virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:19.2.3"],\
+          ["cookie", "npm:1.1.1"],\
+          ["react", "npm:19.2.3"],\
+          ["react-dom", "virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:19.2.3"],\
+          ["react-router", "virtual:2fb57749b0c63386795d245433a82275877f1169acf220202750fd53eda1ade07a3d0c5028035d30dabd533202c1e5248649b9b6950334cfe964f0f6c7bd50e1#npm:7.11.0"],\
+          ["set-cookie-parser", "npm:2.7.2"]\
+        ],\
+        "packagePeers": [\
+          "@types/react-dom",\
+          "@types/react",\
+          "react-dom",\
+          "react"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["react-router-dom", [\
+      ["npm:7.11.0", {\
+        "packageLocation": "../../../AppData/Local/Yarn/Berry/cache/react-router-dom-npm-7.11.0-87756d148f-10c0.zip/node_modules/react-router-dom/",\
+        "packageDependencies": [\
+          ["react-router-dom", "npm:7.11.0"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:7.11.0", {\
+        "packageLocation": "./.yarn/__virtual__/react-router-dom-virtual-2fb57749b0/4/AppData/Local/Yarn/Berry/cache/react-router-dom-npm-7.11.0-87756d148f-10c0.zip/node_modules/react-router-dom/",\
+        "packageDependencies": [\
+          ["@types/react", "npm:19.2.7"],\
+          ["@types/react-dom", "virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:19.2.3"],\
+          ["react", "npm:19.2.3"],\
+          ["react-dom", "virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:19.2.3"],\
+          ["react-router", "virtual:2fb57749b0c63386795d245433a82275877f1169acf220202750fd53eda1ade07a3d0c5028035d30dabd533202c1e5248649b9b6950334cfe964f0f6c7bd50e1#npm:7.11.0"],\
+          ["react-router-dom", "virtual:e427d20367f0fd23016523c67d0a881e31f0f61689df3ea7a40b22c8b875276443e0ec5f88d137e3a11c4be141019163c1ab009ffce38258c00231d05da75063#npm:7.11.0"]\
+        ],\
+        "packagePeers": [\
+          "@types/react-dom",\
+          "@types/react",\
+          "react-dom",\
+          "react"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["resolve-from", [\
       ["npm:4.0.0", {\
         "packageLocation": "../../../AppData/Local/Yarn/Berry/cache/resolve-from-npm-4.0.0-f758ec21bf-10c0.zip/node_modules/resolve-from/",\
@@ -2586,6 +2652,15 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../../../AppData/Local/Yarn/Berry/cache/semver-npm-7.7.3-9cf7b3b46c-10c0.zip/node_modules/semver/",\
         "packageDependencies": [\
           ["semver", "npm:7.7.3"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["set-cookie-parser", [\
+      ["npm:2.7.2", {\
+        "packageLocation": "../../../AppData/Local/Yarn/Berry/cache/set-cookie-parser-npm-2.7.2-e1a4d1221b-10c0.zip/node_modules/set-cookie-parser/",\
+        "packageDependencies": [\
+          ["set-cookie-parser", "npm:2.7.2"]\
         ],\
         "linkType": "HARD"\
       }]\
